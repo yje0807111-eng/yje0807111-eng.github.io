@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.jariitna.twa",
+      "sha256_cert_fingerprints": [
+        "5E:25:F5:17:DD:77:26:66:60:79:59:FD:32:0A:CD:E2:1C:1D:D9:28:96:AB:3D:E0:5A:83:07:72:F2:8C:E8:F4",
+        "08:6E:52:0F:79:FB:76:A5:C5:C8:ED:77:CB:BC:3E:C1:BE:CB:06:A7:AA:55:04:68:54:A2:3F:4A:FA:9A:F3:5D"
+      ]
+    }
+  }
+]
